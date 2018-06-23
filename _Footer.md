@@ -1,0 +1,1 @@
+ &copy; 2018 [Eastern Nazarene College](http://enc.edu) - All Rights Reserved
